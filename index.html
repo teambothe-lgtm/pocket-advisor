@@ -46,7 +46,12 @@
   <p class="msg" id="msg" role="status">Opening the app…</p>
   <a class="btn" id="open" hidden>Open Pocket Advisor</a>
   <p class="help" id="help" hidden>To put Pocket Advisor on your home screen: on iPhone tap Share, then <b>Add to Home Screen</b>. On Android tap the ⋮ menu, then <b>Add to Home screen</b>.</p>
-<img class="store" src="store-logo.png" alt="Wilde East Towne Honda, Madison, WI">
+<img class="store" id="storeLogo" alt="Wilde East Towne Honda, Madison, WI" style="display:none">
+<script>
+  // New store logo (Peter 2026-12-12): staff haven't seen it yet, so it stays hidden until Dec 22, 2026, then shows on its own.
+  (function(){ var d=new Date(), t=d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate();
+    if (t >= 20261222) { var i=document.getElementById('storeLogo'); i.src='store-logo.png'; i.style.display=''; } })();
+</script>
 <script>
   // The app's address: the Apps Script web app URL (Deploy > Manage deployments).
   const APP_URL = 'https://script.google.com/macros/s/AKfycbyVVnr8cG8-e1yDDInk3cJD5LHzdllbVXNGmwgplto6ZLbciE6thzDYfAjdgIv4fbaC/exec';
